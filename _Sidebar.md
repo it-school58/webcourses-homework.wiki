@@ -1,1 +1,2 @@
-[Занятие 1](lesson1-selectors)
+- Курс по HTML и CSS
+- [Занятие 1: Структура, пути, цвета, селекторы](lesson1-selectors)
